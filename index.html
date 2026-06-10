@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Voyager Luxe — Premium luxury travel agency crafting extraordinary journeys to the world's most exclusive destinations. Bespoke itineraries, five-star experiences.">
+  <title>Voyager Luxe — Premium Luxury Travel Experiences</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈</text></svg>">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loading-logo">Voyager Luxe</div>
+    <div class="loading-bar-track">
+      <div class="loading-bar-fill"></div>
+    </div>
+  </div>
+
+  <!-- Cursor Glow -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="mainNav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" id="navLogo">
+        <div class="nav-logo-icon">✈</div>
+        Voyager Luxe
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#why-us">About</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#booking" class="nav-cta">Book Now</a></li>
+      </ul>
+      <div class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ======================== HERO SECTION ======================== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+      <div class="hero-particles" id="heroParticles"></div>
+      <div class="hero-bg-gradient"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        Luxury Travel Redefined
+      </div>
+
+      <h1 class="hero-title">
+        <span class="hero-title-line"><span>Discover the</span></span>
+        <span class="hero-title-line"><span>World's Most</span></span>
+        <span class="hero-title-line"><span><em class="accent">Extraordinary</em> Places</span></span>
+      </h1>
+
+      <p class="hero-description">
+        Curated luxury journeys to the world's most breathtaking destinations.
+        Every detail crafted. Every moment, unforgettable.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#booking" class="btn-primary">
+          Begin Your Journey
+          <span class="btn-arrow">→</span>
+        </a>
+        <a href="#destinations" class="btn-secondary">
+          <button class="btn-play">▶</button>
+          Explore Destinations
+        </a>
+      </div>
+    </div>
+
+    <!-- Floating Cards -->
+    <div class="hero-floating-card hero-float-destinations">
+      <div class="float-label">Happy Travelers</div>
+      <div class="float-avatars">
+        <div class="float-avatar">A</div>
+        <div class="float-avatar">M</div>
+        <div class="float-avatar">S</div>
+        <div class="float-avatar">+</div>
+      </div>
+      <div class="float-stat">2,400+ This Month</div>
+    </div>
+
+    <div class="hero-floating-card hero-float-rating">
+      <div class="float-stars">★★★★★</div>
+      <div class="float-score">4.9</div>
+      <div class="float-reviews">12K+ Reviews</div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="hero-scroll">
+      <span class="hero-scroll-text">Scroll</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ======================== DESTINATIONS ======================== -->
+  <section class="destinations" id="destinations">
+    <div class="container">
+      <div class="destinations-header reveal">
+        <span class="section-label">Curated Escapes</span>
+        <h2 class="section-title">Popular Destinations</h2>
+        <p class="section-subtitle">
+          Hand-picked luxury destinations where every sunset tells a story and every horizon invites wonder.
+        </p>
+      </div>
+
+      <div class="destinations-grid stagger-children">
+        <!-- Santorini - Large -->
+        <div class="dest-card" data-tilt>
+          <img src="images/santorini.webp" alt="Santorini, Greece — white-washed cliffside village at sunset" class="dest-card-img" loading="lazy">
+          <div class="dest-card-overlay"></div>
+          <div class="dest-card-content">
+            <span class="dest-card-tag">Trending</span>
+            <h3 class="dest-card-name">Santorini, Greece</h3>
+            <div class="dest-card-meta">
+              <span>7 Days</span>
+              <span>•</span>
+              <span class="dest-card-price">From $3,200</span>
+            </div>
+          </div>
+          <button class="dest-card-btn" aria-label="View Santorini details">→</button>
+        </div>
+
+        <!-- Maldives -->
+        <div class="dest-card" data-tilt>
+          <img src="images/maldives.webp" alt="Luxury overwater bungalows in the Maldives at sunset" class="dest-card-img" loading="lazy">
+          <div class="dest-card-overlay"></div>
+          <div class="dest-card-content">
+            <span class="dest-card-tag">Exclusive</span>
+            <h3 class="dest-card-name">Maldives</h3>
+            <div class="dest-card-meta">
+              <span>10 Days</span>
+              <span>•</span>
+              <span class="dest-card-price">From $5,800</span>
+            </div>
+          </div>
+          <button class="dest-card-btn" aria-label="View Maldives details">→</button>
+        </div>
+
+        <!-- Bali -->
+        <div class="dest-card" data-tilt>
+          <img src="images/bali.webp" alt="Lush rice terraces and temple in Bali, Indonesia" class="dest-card-img" loading="lazy">
+          <div class="dest-card-overlay"></div>
+          <div class="dest-card-content">
+            <span class="dest-card-tag">Popular</span>
+            <h3 class="dest-card-name">Bali, Indonesia</h3>
+            <div class="dest-card-meta">
+              <span>8 Days</span>
+              <span>•</span>
+              <span class="dest-card-price">From $2,400</span>
+            </div>
+          </div>
+          <button class="dest-card-btn" aria-label="View Bali details">→</button>
+        </div>
+
+        <!-- Paris -->
+        <div class="dest-card" data-tilt>
+          <img src="images/paris.webp" alt="Eiffel Tower illuminated at twilight in Paris" class="dest-card-img" loading="lazy">
+          <div class="dest-card-overlay"></div>
+          <div class="dest-card-content">
+            <span class="dest-card-tag">Romantic</span>
+            <h3 class="dest-card-name">Paris, France</h3>
+            <div class="dest-card-meta">
+              <span>5 Days</span>
+              <span>•</span>
+              <span class="dest-card-price">From $2,900</span>
+            </div>
+          </div>
+          <button class="dest-card-btn" aria-label="View Paris details">→</button>
+        </div>
+
+        <!-- Dubai -->
+        <div class="dest-card" data-tilt>
+          <img src="images/dubai.webp" alt="Dubai skyline with Burj Khalifa above the clouds" class="dest-card-img" loading="lazy">
+          <div class="dest-card-overlay"></div>
+          <div class="dest-card-content">
+            <span class="dest-card-tag">Luxury</span>
+            <h3 class="dest-card-name">Dubai, UAE</h3>
+            <div class="dest-card-meta">
+              <span>6 Days</span>
+              <span>•</span>
+              <span class="dest-card-price">From $4,100</span>
+            </div>
+          </div>
+          <button class="dest-card-btn" aria-label="View Dubai details">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== PACKAGES ======================== -->
+  <section class="packages" id="packages">
+    <div class="container">
+      <div class="packages-header reveal">
+        <span class="section-label">Travel Packages</span>
+        <h2 class="section-title">Choose Your Experience</h2>
+        <p class="section-subtitle">
+          From intimate escapes to grand adventures — tailored luxury for every kind of traveler.
+        </p>
+      </div>
+
+      <div class="packages-grid stagger-children">
+        <!-- Essential -->
+        <div class="package-card">
+          <div class="package-icon">🌊</div>
+          <h3 class="package-name">Essential Escape</h3>
+          <p class="package-desc">A refined getaway with curated stays and signature experiences.</p>
+          <ul class="package-features">
+            <li><span class="check">✓</span> 5-Star Hotel Stays</li>
+            <li><span class="check">✓</span> Airport Transfers</li>
+            <li><span class="check">✓</span> Daily Breakfast</li>
+            <li><span class="check">✓</span> City Tour Included</li>
+            <li><span class="check">✓</span> 24/7 Concierge</li>
+          </ul>
+          <div class="package-price">
+            <span class="currency">$</span>
+            <span class="amount">2,499</span>
+            <span class="per">/person</span>
+          </div>
+          <button class="package-cta package-cta-outline" id="pkg-essential-cta">Select Package</button>
+        </div>
+
+        <!-- Signature — Featured -->
+        <div class="package-card featured">
+          <span class="package-featured-badge">Most Popular</span>
+          <div class="package-icon">✨</div>
+          <h3 class="package-name">Signature Collection</h3>
+          <p class="package-desc">An elevated journey with private guides and exclusive access.</p>
+          <ul class="package-features">
+            <li><span class="check">✓</span> Luxury Suite Upgrades</li>
+            <li><span class="check">✓</span> Private Guided Tours</li>
+            <li><span class="check">✓</span> Fine Dining Experiences</li>
+            <li><span class="check">✓</span> Spa & Wellness Access</li>
+            <li><span class="check">✓</span> Priority Everything</li>
+          </ul>
+          <div class="package-price">
+            <span class="currency">$</span>
+            <span class="amount">4,999</span>
+            <span class="per">/person</span>
+          </div>
+          <button class="package-cta package-cta-gold" id="pkg-signature-cta">Select Package</button>
+        </div>
+
+        <!-- Grand -->
+        <div class="package-card">
+          <div class="package-icon">👑</div>
+          <h3 class="package-name">Grand Voyage</h3>
+          <p class="package-desc">The ultimate luxury — fully bespoke with no limits or boundaries.</p>
+          <ul class="package-features">
+            <li><span class="check">✓</span> Private Villa / Yacht</li>
+            <li><span class="check">✓</span> Personal Butler Service</li>
+            <li><span class="check">✓</span> Helicopter Transfers</li>
+            <li><span class="check">✓</span> Michelin-Star Dining</li>
+            <li><span class="check">✓</span> Bespoke Itinerary</li>
+          </ul>
+          <div class="package-price">
+            <span class="currency">$</span>
+            <span class="amount">9,999</span>
+            <span class="per">/person</span>
+          </div>
+          <button class="package-cta package-cta-outline" id="pkg-grand-cta">Select Package</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== WHY CHOOSE US ======================== -->
+  <section class="why-us" id="why-us">
+    <div class="container">
+      <div class="why-us-layout">
+        <div class="why-us-content reveal-left">
+          <span class="section-label">Why Voyager Luxe</span>
+          <h2 class="section-title">Crafting Journeys Beyond Imagination</h2>
+          <p class="section-subtitle">
+            With over a decade of expertise and a global network of exclusive partners, we transform travel into art.
+          </p>
+
+          <div class="why-us-features">
+            <div class="why-feature">
+              <div class="why-feature-icon">🎯</div>
+              <div>
+                <h4 class="why-feature-title">Bespoke Itineraries</h4>
+                <p class="why-feature-desc">Every journey is uniquely crafted around your desires, interests, and travel style.</p>
+              </div>
+            </div>
+            <div class="why-feature">
+              <div class="why-feature-icon">🌍</div>
+              <div>
+                <h4 class="why-feature-title">Global Network</h4>
+                <p class="why-feature-desc">Access to 500+ luxury partners across 80 countries for exclusive experiences.</p>
+              </div>
+            </div>
+            <div class="why-feature">
+              <div class="why-feature-icon">🛡️</div>
+              <div>
+                <h4 class="why-feature-title">Complete Peace of Mind</h4>
+                <p class="why-feature-desc">24/7 concierge support, comprehensive insurance, and flexible booking protection.</p>
+              </div>
+            </div>
+            <div class="why-feature">
+              <div class="why-feature-icon">💎</div>
+              <div>
+                <h4 class="why-feature-title">VIP Treatment</h4>
+                <p class="why-feature-desc">Priority access, private transfers, and curated surprises at every destination.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-us-visual reveal-right">
+          <div class="why-us-globe">
+            <div class="globe-dot"></div>
+            <div class="globe-dot"></div>
+            <div class="globe-dot"></div>
+            <div class="globe-dot"></div>
+            <div class="globe-dot"></div>
+          </div>
+          <div class="why-float-card why-float-card-1">
+            <div class="why-float-number">500+</div>
+            <div class="why-float-text">Luxury Partners</div>
+          </div>
+          <div class="why-float-card why-float-card-2">
+            <div class="why-float-number">80+</div>
+            <div class="why-float-text">Countries</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== TESTIMONIALS ======================== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="testimonials-header reveal">
+        <span class="section-label">Client Stories</span>
+        <h2 class="section-title">Voices of Our Travelers</h2>
+        <p class="section-subtitle">
+          Real experiences from guests who trusted us to create their most treasured memories.
+        </p>
+      </div>
+    </div>
+
+    <div class="testimonials-track" id="testimonialsTrack">
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <div class="testimonial-quote-icon">"</div>
+        <p class="testimonial-text">
+          Voyager Luxe transformed our honeymoon into something truly magical. The overwater villa in the Maldives, the private sunset dinner — every moment was perfection beyond our wildest dreams.
+        </p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">JC</div>
+          <div>
+            <div class="testimonial-author-name">James & Clara</div>
+            <div class="testimonial-author-role">Maldives Honeymoon</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <div class="testimonial-quote-icon">"</div>
+        <p class="testimonial-text">
+          The attention to detail is unmatched. From the moment we landed in Santorini to our private yacht tour, everything was seamless. This is how luxury travel should feel.
+        </p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">SR</div>
+          <div>
+            <div class="testimonial-author-name">Sofia Rodriguez</div>
+            <div class="testimonial-author-role">Greek Islands Explorer</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <div class="testimonial-quote-icon">"</div>
+        <p class="testimonial-text">
+          I've traveled extensively, but Voyager Luxe revealed a side of Japan I never knew existed. The private tea ceremony in Kyoto and the hidden ryokan stay were absolutely extraordinary.
+        </p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">DM</div>
+          <div>
+            <div class="testimonial-author-name">Daniel Müller</div>
+            <div class="testimonial-author-role">Japan Cultural Tour</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <div class="testimonial-quote-icon">"</div>
+        <p class="testimonial-text">
+          The Grand Voyage package exceeded every expectation. Private helicopter transfers in Dubai, a personal butler, and Michelin-star dining — pure luxury at its finest.
+        </p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">AK</div>
+          <div>
+            <div class="testimonial-author-name">Amara Kingsley</div>
+            <div class="testimonial-author-role">Dubai Grand Voyage</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <div class="testimonial-quote-icon">"</div>
+        <p class="testimonial-text">
+          Our family trip to Bali was incredibly well-organized. The kids loved the adventure activities while we enjoyed the spa retreats. Voyager Luxe perfectly balanced everyone's needs.
+        </p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">LP</div>
+          <div>
+            <div class="testimonial-author-name">The Patel Family</div>
+            <div class="testimonial-author-role">Bali Family Retreat</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== STATS ======================== -->
+  <section class="stats" id="stats">
+    <div class="container">
+      <div class="stats-inner reveal-scale">
+        <div class="stats-bg-pattern"></div>
+        <div class="stats-grid">
+          <div class="stat-item">
+            <span class="stat-icon">🌍</span>
+            <div class="stat-number" data-target="80">0</div>
+            <div class="stat-label">Countries Explored</div>
+          </div>
+          <div class="stat-item">
+            <span class="stat-icon">✈️</span>
+            <div class="stat-number" data-target="15000">0</div>
+            <div class="stat-label">Happy Travelers</div>
+          </div>
+          <div class="stat-item">
+            <span class="stat-icon">⭐</span>
+            <div class="stat-number" data-target="4.9" data-decimal="true">0</div>
+            <div class="stat-label">Average Rating</div>
+          </div>
+          <div class="stat-item">
+            <span class="stat-icon">🏆</span>
+            <div class="stat-number" data-target="35">0</div>
+            <div class="stat-label">Luxury Awards</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== BOOKING / CONTACT ======================== -->
+  <section class="booking" id="booking">
+    <div class="container">
+      <div class="booking-layout">
+        <div class="booking-info reveal-left">
+          <span class="section-label">Start Planning</span>
+          <h2 class="section-title">Your Dream Journey Awaits</h2>
+          <p class="section-subtitle">
+            Ready to explore the extraordinary? Reach out and let our travel architects design your perfect escape.
+          </p>
+
+          <div class="booking-contact-items">
+            <div class="booking-contact-item">
+              <div class="booking-contact-icon">📞</div>
+              <div>
+                <div class="booking-contact-label">Call Us</div>
+                <div class="booking-contact-value">+1 (888) 456-7890</div>
+              </div>
+            </div>
+            <div class="booking-contact-item">
+              <div class="booking-contact-icon">✉️</div>
+              <div>
+                <div class="booking-contact-label">Email Us</div>
+                <div class="booking-contact-value">hello@voyagerluxe.com</div>
+              </div>
+            </div>
+            <div class="booking-contact-item">
+              <div class="booking-contact-icon">📍</div>
+              <div>
+                <div class="booking-contact-label">Visit Us</div>
+                <div class="booking-contact-value">100 Park Avenue, New York, NY</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="booking-form-wrapper reveal-right">
+          <h3 class="booking-form-title">Book Your Experience</h3>
+          <p class="booking-form-desc">Fill in your details and we'll craft the perfect itinerary for you.</p>
+
+          <form id="bookingForm" onsubmit="return false;">
+            <div class="form-grid">
+              <div class="form-group">
+                <label class="form-label" for="firstName">First Name</label>
+                <input type="text" class="form-input" id="firstName" placeholder="John" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="lastName">Last Name</label>
+                <input type="text" class="form-input" id="lastName" placeholder="Doe" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="email">Email</label>
+                <input type="email" class="form-input" id="email" placeholder="john@example.com" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="phone">Phone</label>
+                <input type="tel" class="form-input" id="phone" placeholder="+1 (555) 000-0000">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="destination">Destination</label>
+                <select class="form-input" id="destination">
+                  <option value="" disabled selected>Choose your dream destination</option>
+                  <option value="santorini">Santorini, Greece</option>
+                  <option value="maldives">Maldives</option>
+                  <option value="bali">Bali, Indonesia</option>
+                  <option value="paris">Paris, France</option>
+                  <option value="dubai">Dubai, UAE</option>
+                  <option value="swiss-alps">Swiss Alps</option>
+                  <option value="japan">Kyoto, Japan</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="travelDate">Travel Date</label>
+                <input type="date" class="form-input" id="travelDate">
+              </div>
+              <div class="form-group full-width">
+                <label class="form-label" for="message">Special Requests</label>
+                <textarea class="form-input" id="message" placeholder="Tell us about your dream trip — preferences, must-see spots, special occasions..." rows="4"></textarea>
+              </div>
+              <div class="form-group full-width form-submit">
+                <button type="submit" class="btn-primary" id="submitBooking">
+                  Send Inquiry
+                  <span class="btn-arrow">→</span>
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <div class="nav-logo-icon">✈</div>
+            Voyager Luxe
+          </a>
+          <p class="footer-brand-desc">
+            Crafting extraordinary travel experiences since 2012. Every journey is a masterpiece designed to inspire, delight, and create lasting memories.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social" aria-label="Instagram">📷</a>
+            <a href="#" class="footer-social" aria-label="Twitter">𝕏</a>
+            <a href="#" class="footer-social" aria-label="Facebook">f</a>
+            <a href="#" class="footer-social" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Destinations</h4>
+          <ul class="footer-links">
+            <li><a href="#">Santorini</a></li>
+            <li><a href="#">Maldives</a></li>
+            <li><a href="#">Bali</a></li>
+            <li><a href="#">Paris</a></li>
+            <li><a href="#">Dubai</a></li>
+            <li><a href="#">Swiss Alps</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Partners</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Support</h4>
+          <ul class="footer-links">
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Travel Insurance</a></li>
+            <li><a href="#">Cancellation Policy</a></li>
+            <li><a href="#">FAQs</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copyright">
+          © 2026 Voyager Luxe. All rights reserved.
+        </div>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
